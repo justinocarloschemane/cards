@@ -1,28 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
-    <style>
-        
-    </style>
+    <title>Login & Registration Form</title>
+    <link rel="stylesheet" href="./css/style.css">
 </head>
+
 <body>
-    <h1 style="color: blue">Login</h1>
-    <hr/>
-    <form action="">
+    <div class="wrapper">
+        <form action="">
+            <h1>Login</h1>
+            <div class="input-box">
+                <input type="text" placeholder="username" required />
+            </div>
+            <div class="input-box">
+                <input type="password" placeholder="password" required />
+            </div>
+            <div class="remember-forget">
+                <label><input type="checkbox">Remenber me</label>
+                <label><a href="#">Forget password</a></label>
+            </div>
 
-        <label for="username"> Username:
-    
-            <input type="text" id="username" placeholder=""/>
-        </label> <br/>
-        <label for="password"> Password:
-    
-            <input type="password" id="password" placeholder=""/>
-        </label> <br/>
-
-        <button type="button">Login</button>
+            <button type="button" class="btn">Login</button>
+            <div class="register-link">
+                <p>Don't have an account <a href="#">Register</a></p>
+            </div>
+    </div>
     </form>
+    </div>
 </body>
+
 </html>
